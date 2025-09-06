@@ -1,0 +1,16 @@
+{
+  "app_name": "Smart Menu",
+  "categories": "Kategoriyalar",
+  "foods": "Taomlar",
+  "drinks": "Ichimliklar",
+  "desserts": "Desertlar",
+  "cart": "Savatcha",
+  "add_to_cart": "Qo'shish",
+  "total": "Umumiy summa",
+  "checkout": "To'lov qilish",
+  "reservation": "Rezervatsiya",
+  "book_table": "Stol band qilish",
+  "profile": "Profil",
+  "login": "Kirish",
+  "signup": "Ro'yxatdan o'tish"
+}

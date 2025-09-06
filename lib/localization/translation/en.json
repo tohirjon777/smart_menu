@@ -1,0 +1,16 @@
+{
+  "app_name": "Smart Menu",
+  "categories": "Categories",
+  "foods": "Foods",
+  "drinks": "Drinks",
+  "desserts": "Desserts",
+  "cart": "Cart",
+  "add_to_cart": "Add to cart",
+  "total": "Total",
+  "checkout": "Checkout",
+  "reservation": "Reservation",
+  "book_table": "Book a Table",
+  "profile": "Profile",
+  "login": "Login",
+  "signup": "Sign Up"
+}

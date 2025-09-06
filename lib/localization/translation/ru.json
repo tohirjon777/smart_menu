@@ -1,0 +1,16 @@
+{
+  "app_name": "Smart Menu",
+  "categories": "Категории",
+  "foods": "Блюда",
+  "drinks": "Напитки",
+  "desserts": "Десерты",
+  "cart": "Корзина",
+  "add_to_cart": "Добавить",
+  "total": "Итого",
+  "checkout": "Оплатить",
+  "reservation": "Бронирование",
+  "book_table": "Забронировать столик",
+  "profile": "Профиль",
+  "login": "Войти",
+  "signup": "Регистрация"
+}

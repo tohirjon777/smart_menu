@@ -1,0 +1,55 @@
+name: smart_menu
+description: Smart Menu - restoranlar uchun smart menyu mobil ilovasi
+publish_to: "none" # pub.dev ga yuklanmaydi
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI va ikonlar
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # State management
+  provider: ^6.1.2
+
+  # JSON va API
+  http: ^1.2.2
+
+  # QR kod skaneri
+  qr_code_scanner_plus: ^2.0.0
+
+  # Mahalliy saqlash (cart va user data uchun)
+  shared_preferences: ^2.3.2
+
+  # Ko‘p tillilik
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Fonts (Roboto + Google Fonts)
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+
+  # Rasm va boshqa fayllar
+  assets:
+    - assets/images/
+    - assets/icons/
+    - lib/localization/translations/
